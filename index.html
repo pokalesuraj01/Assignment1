@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"/>
+  <meta charset="UTF-8"/>       
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Practice Grid Layout</title>
   <style>
@@ -72,17 +72,15 @@
     }
 
     
-    .b456-wrapper {
-      grid-column: 5 / 9;
-      grid-row: 3 / 4;
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 3px;
-      /* The wrapper must have no padding so children touch edges */
-      padding: 0;
-      /* background shows as gap between children */
-      background: #555;
-    }
+  .b456-wrapper {
+    grid-column: 5 / 9;
+    grid-row: 3 / 5;   /* changed from 3 / 4 */
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3px;
+    padding: 0;
+    background: #555;
+  }
 
 
     /* ── Box 7: Red, col 9-12, row 1-2 ── */
